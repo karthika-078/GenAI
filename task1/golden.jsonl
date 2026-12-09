@@ -1,0 +1,13 @@
+
+{"ticket":"I was charged twice for my monthly subscription.","category":"Billing"}
+{"ticket":"Please refund the payment I made yesterday.","category":"Billing"}
+{"ticket":"I have not received my invoice for this month.","category":"Billing"}
+{"ticket":"My credit card payment was declined.","category":"Billing"}
+{"ticket":"The application crashes whenever I open it.","category":"Technical"}
+{"ticket":"The website is showing a server error.","category":"Technical"}
+{"ticket":"I cannot connect to the application.","category":"Technical"}
+{"ticket":"The search feature is not working correctly.","category":"Technical"}
+{"ticket":"I forgot my password and cannot log in.","category":"Account"}
+{"ticket":"Please update the email address linked to my account.","category":"Account"}
+{"ticket":"My account has been locked.","category":"Account"}
+{"ticket":"I want to change my profile information.","category":"Account"}
