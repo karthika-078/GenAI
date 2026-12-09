@@ -19,7 +19,7 @@ if not API_KEY:
         "OPENROUTER_API_KEY missing. Check your .env file."
     )
 
-# OpenRouter client
+
 client = OpenAI(
     api_key=API_KEY,
     base_url="https://openrouter.ai/api/v1"
